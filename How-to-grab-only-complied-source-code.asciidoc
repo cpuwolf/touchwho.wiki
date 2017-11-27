@@ -5,6 +5,6 @@
 1. Compile your source code
 1. After compile is done, Ctrl+C quit touchwho
 1. Touchwho will write to a file named touchwho_filelist_2016_10_18_12325.txt
-1. >tar cfj xxxx.bz2 -T touchwho_filelist_2016_10_18_12325.txt
+1. >tar cfhj xxxx.bz2 -T touchwho_filelist_2016_10_18_12325.txt
 
 xxxx.bz2 is a package of only compiled code
