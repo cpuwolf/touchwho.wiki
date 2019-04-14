@@ -1,4 +1,4 @@
-tips:
+tips starting from 3.0 and above
 
 monitor the current folder, but exclude:
 
